@@ -1,0 +1,51 @@
+.page {
+  --color-background: #eef4f9;
+  --color-surface: #f9fbfd;
+  --color-text: #0f1e2b;
+  --color-text-muted: #2d4356;
+  --color-primary: #fc6e22;
+  --color-primary-shadow: #b84a0e;
+  --color-primary-strong: #216699;
+  --color-primary-deep: #0d466f;
+  --color-success: #8fa41a;
+  --color-success-soft: #eef3d4;
+  --color-soft: #d3e5f3;
+  --color-border: #b9cfe2;
+  --color-locked: #dde8f1;
+  --color-on-primary: #0f1e2b;
+  --color-on-strong: #ffffff;
+  --color-on-success: #0f1e2b;
+  --color-overlay: rgba(13, 70, 111, 0.45);
+  --shadow: 0 6px 20px rgba(13, 70, 111, 0.15);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  transition: background-color 0.2s ease;
+}
+
+.page_theme_dark {
+  --color-background: #0b1a26;
+  --color-surface: #13283a;
+  --color-text: #f4f8fb;
+  --color-text-muted: #d2dde6;
+  --color-primary: #ff7a30;
+  --color-primary-shadow: #b84a0e;
+  --color-primary-strong: #5694c6;
+  --color-primary-deep: #216699;
+  --color-success: #a3b92a;
+  --color-success-soft: #26300c;
+  --color-soft: #1e3a52;
+  --color-border: #2f4d67;
+  --color-locked: #1d3245;
+  --color-on-primary: #0b1a26;
+  --color-on-strong: #0b1a26;
+  --color-on-success: #0b1a26;
+  --color-overlay: rgba(4, 12, 18, 0.65);
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}

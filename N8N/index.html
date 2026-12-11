@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Caminho prático para aprender N8N em 15 dias e criar automações reais para empresas"
+    />
+    <meta name="author" content="Felipe Leite" />
+    <meta
+      name="keywords"
+      content="n8n, automação, workflow, api, webhook, estudos"
+    />
+    <link rel="stylesheet" href="./pages/index.css" />
+    <link rel="icon" href="./favicon.ico" />
+    <title>N8N | Estudos</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <button
+          class="header__menu-button"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span class="header__menu-line"></span>
+          <span class="header__menu-line"></span>
+          <span class="header__menu-line"></span>
+        </button>
+        <h1 class="header__title">N8N</h1>
+        <button
+          class="header__theme-button"
+          type="button"
+          aria-label="Ativar modo escuro"
+        >
+          <svg
+            class="header__icon header__icon_type_moon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+          </svg>
+          <svg
+            class="header__icon header__icon_type_sun"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4.5" />
+            <path
+              d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <div class="menu__panel">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="#caminho">Caminho</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#desafios">Desafios</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#refrescar">Refrescar memória</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#objetivo">Objetivo alcançado</a>
+            </li>
+          </ul>
+          <div class="menu__actions">
+            <button class="menu__button" type="button" id="save-button">
+              Salvar progresso
+            </button>
+            <label class="menu__button" for="load-input">
+              Carregar progresso
+            </label>
+            <input
+              class="menu__file"
+              type="file"
+              id="load-input"
+              accept=".json,application/json"
+            />
+            <button
+              class="menu__button menu__button_type_reset"
+              type="button"
+              id="reset-button"
+            >
+              Zerar progresso
+            </button>
+          </div>
+          <p class="menu__note">
+            Seu progresso fica guardado neste navegador. Use "Salvar progresso"
+            para baixar uma cópia em arquivo e "Carregar progresso" para
+            recuperá-la.
+          </p>
+        </div>
+      </nav>
+
+      <main class="content">
+        <section class="view" id="caminho">
+          <h2 class="view__title">Caminho</h2>
+          <p class="view__text">
+            15 dias, do básico ao avançado. Cada dia é um tema com explicação e
+            exercícios práticos. Termine um exercício para liberar o próximo.
+          </p>
+          <ol class="path"></ol>
+        </section>
+
+        <section class="view view_hidden" id="desafios">
+          <h2 class="view__title">Desafios</h2>
+          <p class="view__text">
+            Exercícios difíceis que misturam tudo o que você já estudou. Novos
+            desafios são liberados conforme você conclui os dias do caminho.
+          </p>
+          <div class="panel">
+            <p class="panel__text" id="challenge-status"></p>
+            <button
+              class="button button_type_primary"
+              type="button"
+              id="challenge-button"
+            >
+              Gerar desafio
+            </button>
+          </div>
+          <ul class="challenges"></ul>
+        </section>
+
+        <section class="view view_hidden" id="refrescar">
+          <h2 class="view__title">Refrescar memória</h2>
+          <p class="view__text">
+            Sorteia um exercício que você já fez para relembrar o conteúdo.
+            Refazer não muda o seu progresso.
+          </p>
+          <div class="panel">
+            <p class="panel__text" id="review-status"></p>
+            <button
+              class="button button_type_primary"
+              type="button"
+              id="review-button"
+            >
+              Sortear exercício
+            </button>
+          </div>
+        </section>
+
+        <section class="view view_hidden" id="objetivo">
+          <h2 class="view__title">Objetivo alcançado</h2>
+          <p class="view__text">
+            O seu avanço no caminho, as skills que você já desenvolveu e o que
+            ainda vai aprender.
+          </p>
+          <div class="goal"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="footer__text">© 2026 Felipe Leite · Estudos de N8N</p>
+      </footer>
+
+      <dialog class="popup" aria-labelledby="popup-title">
+        <div class="popup__container">
+          <button class="popup__close" type="button" aria-label="Fechar">
+            ×
+          </button>
+          <div class="popup__content"></div>
+        </div>
+      </dialog>
+
+      <p class="toast" role="status" aria-live="polite"></p>
+    </div>
+
+    <script src="./scripts/themes-basic.js"></script>
+    <script src="./scripts/themes-advanced.js"></script>
+    <script src="./scripts/challenges.js"></script>
+    <script src="./scripts/storage.js"></script>
+    <script src="./scripts/course.js"></script>
+    <script src="./scripts/format.js"></script>
+    <script src="./scripts/exercise.js"></script>
+    <script src="./scripts/views.js"></script>
+    <script src="./scripts/index.js"></script>
+  </body>
+</html>

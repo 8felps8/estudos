@@ -1,0 +1,17 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Dependências e logs
+node_modules/
+*.log
+
+# Segredos (chaves de API, tokens, senhas)
+.env
+.env.*
+!.env.example
