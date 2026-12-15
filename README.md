@@ -1,9 +1,12 @@
 # Estudos
 
-**Acesse o site:** [https://8felps8.github.io/estudos/N8N/](https://8felps8.github.io/estudos/N8N/)
+**Acesse os sites:**
+
+- **N8N:** [https://8felps8.github.io/estudos/N8N/](https://8felps8.github.io/estudos/N8N/)
+- **Python:** [https://8felps8.github.io/estudos/Python/](https://8felps8.github.io/estudos/Python/)
 
 Repositório pessoal de estudos. Cada tema tem a sua pasta, com um site de
-aprendizagem prático, organizado em dias e exercícios.
+aprendizagem prático, organizado em etapas e exercícios.
 
 > **Aviso:** este projeto foi desenvolvido com a ajuda do
 > [Claude Code](https://claude.com/claude-code), assistente de programação da
@@ -14,11 +17,11 @@ aprendizagem prático, organizado em dias e exercícios.
 | Tema | Link | Status |
 |---|---|---|
 | N8N | [Abrir o site](https://8felps8.github.io/estudos/N8N/) | Pronto: 15 dias, 68 exercícios e 13 desafios |
-| Python | Em breve | Planejado |
+| Python | [Abrir o site](https://8felps8.github.io/estudos/Python/) | Pronto: 14 módulos, 63 exercícios e 11 desafios |
 
 ## Como abrir
 
-Clique no link do tema na tabela acima. O site abre direto no navegador, sem
+Clique no link do tema no topo ou na tabela acima. O site abre direto no navegador, sem
 instalar nada e sem criar conta.
 
 O seu progresso fica salvo no próprio navegador. Cada pasta tem um README

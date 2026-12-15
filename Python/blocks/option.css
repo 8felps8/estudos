@@ -1,0 +1,44 @@
+.option {
+  padding: 14px 16px;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.option:hover {
+  border-color: var(--color-primary-strong);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option_selected {
+  border-color: var(--color-primary-strong);
+  background-color: var(--color-soft);
+}
+
+.option_state_correct {
+  border-color: var(--color-success);
+  background-color: var(--color-success);
+  color: var(--color-on-success);
+}
+
+.option_state_wrong {
+  border-style: dashed;
+  border-color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+/* Código dentro da opção certa: mesma cor do texto, para não sumir no verde */
+.option_state_correct .rich__code {
+  background-color: rgba(0, 0, 0, 0.12);
+  color: inherit;
+}

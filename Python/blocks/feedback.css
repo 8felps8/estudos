@@ -1,0 +1,26 @@
+.feedback {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.feedback_type_success {
+  border: 2px solid var(--color-success);
+  background-color: var(--color-success-soft);
+}
+
+.feedback_type_error {
+  border: 2px dashed var(--color-text-muted);
+  background-color: var(--color-background);
+}
+
+.feedback__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.feedback__tip-title {
+  margin: 16px 0 4px;
+  font-weight: 600;
+}

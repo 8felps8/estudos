@@ -1,0 +1,37 @@
+.rich__paragraph {
+  margin: 0 0 12px;
+}
+
+.rich__paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.rich__code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background-color: var(--color-soft);
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.rich__pre {
+  margin: 0 0 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  border-radius: 12px;
+  background-color: #0b1a26;
+  color: #d3e5f3;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.rich__list {
+  margin: 0 0 12px;
+  padding-left: 22px;
+}
+
+.rich__list-item {
+  margin-bottom: 4px;
+}
