@@ -36,3 +36,9 @@
   border-color: var(--color-text-muted);
   text-decoration: line-through;
 }
+
+/* Código dentro da opção certa: mesma cor do texto, para não sumir no verde */
+.option_state_correct .rich__code {
+  background-color: rgba(0, 0, 0, 0.12);
+  color: inherit;
+}

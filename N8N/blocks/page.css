@@ -1,6 +1,6 @@
 .page {
-  --color-background: #eef4f9;
-  --color-surface: #f9fbfd;
+  --color-background: #d3e5f3;
+  --color-surface: #eef4f9;
   --color-text: #0f1e2b;
   --color-text-muted: #2d4356;
   --color-primary: #fc6e22;
@@ -9,8 +9,8 @@
   --color-primary-deep: #0d466f;
   --color-success: #8fa41a;
   --color-success-soft: #eef3d4;
-  --color-soft: #d3e5f3;
-  --color-border: #b9cfe2;
+  --color-soft: #c2d9ec;
+  --color-border: #9dbbd6;
   --color-locked: #dde8f1;
   --color-on-primary: #0f1e2b;
   --color-on-strong: #ffffff;
